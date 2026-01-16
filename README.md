@@ -1,50 +1,124 @@
-# Welcome to your Expo app 👋
+# RangeIQ Mobile ⚡🚗
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+> Intelligent EV Range Prediction App for iOS & Android
 
-## Get started
+RangeIQ is a mobile application that helps Electric Vehicle owners accurately estimate their vehicle's range based on real-world conditions. Unlike manufacturer estimates, RangeIQ considers **13+ factors** including weather, elevation, driving style, and vehicle settings.
 
-1. Install dependencies
+## ✨ Features
+
+- **🎯 Accurate Range Prediction** - Real-world range estimates considering multiple environmental and vehicle factors
+- **🗺️ Route Planning** - Integration with Google Maps for route distance and elevation data
+- **🌡️ Weather Impact** - Real-time weather data affecting range calculations (temperature, wind, rain)
+- **⚙️ Vehicle Settings** - Personalized configurations (regen level, HVAC, tire pressure, drive mode)
+- **📍 Saved Locations** - Store frequently visited destinations for quick access
+- **📊 Visual Range Ring** - Intuitive circular indicator showing estimated range
+
+## 🛠️ Tech Stack
+
+| Technology       | Purpose                         |
+| ---------------- | ------------------------------- |
+| **Expo SDK 54**  | Cross-platform mobile framework |
+| **React Native** | UI framework                    |
+| **TypeScript**   | Type-safe JavaScript            |
+| **Expo Router**  | File-based navigation           |
+| **Zustand**      | Lightweight state management    |
+| **AsyncStorage** | Persistent local storage        |
+
+## 📁 Project Structure
+
+```
+RangeIQ-mobile/
+├── app/                    # Expo Router pages (tabs navigation)
+├── src/
+│   ├── components/         # Reusable UI components
+│   ├── services/           # Business logic & API integrations
+│   ├── store/              # Zustand state management
+│   ├── theme/              # Design tokens
+│   └── types/              # TypeScript interfaces
+├── assets/                 # Images, fonts, etc.
+└── .env                    # Environment variables (not committed)
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+- Expo Go app (for testing on physical device)
+- Google Maps API key
+
+### Installation
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/your-username/RangeIQ-mobile.git
+   cd RangeIQ-mobile
+   ```
+
+2. **Install dependencies**
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. **Set up environment variables**
 
    ```bash
-   npx expo start
+   cp .env.example .env
    ```
 
-In the output, you'll find options to open the app in a
+   Edit `.env` and add your Google Maps API key:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   ```
+   EXPO_PUBLIC_GOOGLE_MAPS_API_KEY=your_api_key_here
+   ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+4. **Start the development server**
 
-## Get a fresh project
+   ```bash
+   npm start
+   ```
 
-When you're ready, run:
+5. **Run on device/emulator**
+   - Scan the QR code with Expo Go (Android) or Camera app (iOS)
+   - Press `a` for Android emulator
+   - Press `i` for iOS simulator
 
-```bash
-npm run reset-project
-```
+## 📱 Scripts
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+| Command           | Description                   |
+| ----------------- | ----------------------------- |
+| `npm start`       | Start Expo development server |
+| `npm run android` | Run on Android                |
+| `npm run ios`     | Run on iOS                    |
+| `npm run web`     | Run on web browser            |
+| `npm run lint`    | Run ESLint                    |
 
-## Learn more
+## 🔑 API Keys Required
 
-To learn more about developing your project with Expo, look at the following resources:
+- **Google Maps API** - Enable the following APIs in Google Cloud Console:
+  - Places API
+  - Directions API
+  - Geocoding API
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 📖 Documentation
 
-## Join the community
+For detailed documentation, see [DOCUMENTATION.md](./DOCUMENTATION.md).
 
-Join our community of developers creating universal apps.
+## 🤝 Contributing
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is private and proprietary.
+
+---
+
+Built with ❤️ using [Expo](https://expo.dev)
